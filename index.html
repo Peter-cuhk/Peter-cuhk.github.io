@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yuxiang Xie</title>
+  <meta name="description" content="Yuxiang (Peter) Xie — undergraduate researcher in embodied AI: vision-language-action models, world models, and robot learning.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // apply saved language before first paint
+    (function () {
+      var l = localStorage.getItem('lang');
+      if (l === 'zh' || l === 'en') document.documentElement.setAttribute('data-lang', l);
+    })();
+  </script>
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar">
+  <div class="container">
+    <a href="#about" class="nav-brand">Yuxiang Xie</a>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="#about"><span lang="en">About</span><span lang="zh">关于</span></a>
+        <a href="#publications"><span lang="en">Publications</span><span lang="zh">论文</span></a>
+        <a href="#projects"><span lang="en">Projects</span><span lang="zh">项目</span></a>
+        <a href="#experience"><span lang="en">Experience</span><span lang="zh">经历</span></a>
+        <a href="#honors"><span lang="en">Honors</span><span lang="zh">荣誉</span></a>
+        <a href="#travel"><span lang="en">Travel</span><span lang="zh">旅行</span></a>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en">EN</button>
+        <button type="button" data-set-lang="zh">中文</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section">
+  <div class="container about-grid">
+    <div class="portrait-wrapper">
+      <img src="assets/img/photo.jpg" alt="Yuxiang Xie">
+    </div>
+    <div>
+      <h1 class="about-name">Yuxiang Xie<span class="alias">aka Peter</span></h1>
+      <div class="about-title">
+        <span lang="en">Undergraduate, ECE @ CUHK-Shenzhen · Exchange Student @ University of Toronto</span>
+        <span lang="zh">香港中文大学（深圳）电子与计算机工程本科生 · 多伦多大学交换生</span>
+      </div>
+
+      <p class="about-bio" lang="en">
+        I am a third-year undergraduate in Electrical and Computer Engineering at
+        <a href="https://www.cuhk.edu.cn/en" target="_blank" rel="noopener">The Chinese University of Hong Kong, Shenzhen</a>
+        (GPA 3.84/4.00, top 3%), and currently an exchange student at the
+        <a href="https://www.utoronto.ca/" target="_blank" rel="noopener">University of Toronto</a>.
+        I am also a research intern at <a href="#experience">COCO Matrix</a>, mentored by <a href="https://wkwan7.github.io/" target="_blank" rel="noopener">Weikang Wan</a>, <a href="https://www.mengdixu.me/" target="_blank" rel="noopener">Mengdi Xu</a>, and <a href="https://yuxianggao.com/" target="_blank" rel="noopener">Yuxiang Gao</a>.
+        Previously, I was a research intern at <a href="#experience">vivo Robotics Lab</a>, where our team
+        <strong>Prismbot</strong> won the <strong>Champion of the AgiBot World Challenge 2026</strong>
+        (Reasoning to Action Track) at ICRA 2026.
+      </p>
+      <p class="about-bio" lang="zh">
+        我是<a href="https://www.cuhk.edu.cn/" target="_blank" rel="noopener">香港中文大学（深圳）</a>电子与计算机工程专业大三本科生（GPA 3.84/4.00，前 3%），
+        目前在<a href="https://www.utoronto.ca/" target="_blank" rel="noopener">多伦多大学</a>交换。
+        同时在 <a href="#experience">COCO Matrix</a> 担任研究实习生，导师为 <a href="https://wkwan7.github.io/" target="_blank" rel="noopener">Weikang Wan</a>、<a href="https://www.mengdixu.me/" target="_blank" rel="noopener">Mengdi Xu</a> 和 <a href="https://yuxianggao.com/" target="_blank" rel="noopener">Yuxiang Gao</a>。
+        此前在 <a href="#experience">vivo 机器人实验室</a>担任研究实习生，所在团队 <strong>Prismbot</strong>
+        获得 ICRA 2026 <strong>AgiBot World Challenge 2026（Reasoning to Action 赛道）冠军</strong>。
+      </p>
+
+      <p class="about-bio" lang="en">
+        My research focuses on <strong>embodied intelligence</strong>. I work on
+        <strong>vision-language-action (VLA) models</strong>, <strong>world models</strong>,
+        <strong>in-context learning for robots</strong>, and <strong>learning from failure</strong>: policies that remember, adapt from their own failures,
+        and stay robust under real-world perturbations. I also care a lot about <strong>robot data</strong> —
+        how it is collected, cleaned, and scaled.
+      </p>
+      <p class="about-bio" lang="zh">
+        我的研究方向是<strong>具身智能</strong>，主要关注<strong>视觉-语言-动作（VLA）模型</strong>、<strong>世界模型</strong>
+        、<strong>机器人上下文学习</strong>以及<strong>从失败中学习</strong>：让策略具备记忆、能从自身失败中学习，并在真实世界扰动下保持鲁棒。
+        我也非常关注<strong>机器人数据</strong>的采集、清洗与规模化。
+      </p>
+
+      <p class="about-bio">
+        <span lang="en">📢 <strong>I am seeking PhD positions starting in Fall 2028.</strong></span>
+        <span lang="zh">📢 <strong>我正在申请 2028 年秋季入学的博士项目。</strong></span>
+      </p>
+
+      <div class="social-links">
+        <a href="mailto:124090742@link.cuhk.edu.cn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          <span lang="en">Email</span><span lang="zh">邮箱</span>
+        </a>
+        <a href="assets/docs/Yuxiang_Xie_CV.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+          CV
+        </a>
+        <a href="https://github.com/Peter-cuhk" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+          GitHub
+        </a>
+        <button type="button" id="wechat-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.7 3C4.45 3 1 5.87 1 9.4c0 2.03 1.14 3.84 2.92 5.01L3.2 16.6l2.56-1.33c.9.25 1.88.4 2.9.4l.47-.01A5.9 5.9 0 0 1 9 14c0-3.3 3.13-5.97 7-5.97l.36.01C15.66 5.15 12.5 3 8.7 3zM6 7.6a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm5.4 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2zM16 9.5c-3.31 0-6 2.24-6 5s2.69 5 6 5c.73 0 1.43-.1 2.07-.3L20.4 20.4l-.58-1.9C21.17 17.58 22 16.13 22 14.5c0-2.76-2.69-5-6-5zm-2 2.9a.85.85 0 1 1 0 1.7.85.85 0 0 1 0-1.7zm4 0a.85.85 0 1 1 0 1.7.85.85 0 0 1 0-1.7z"/></svg>
+          <span lang="en">WeChat</span><span lang="zh">微信</span>
+        </button>
+        <div class="wechat-pop" id="wechat-pop">WeChat ID: 17758279107</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWS ============ -->
+<section id="news" class="section section-alt">
+  <div class="container">
+    <h2 class="section-title"><span lang="en"><span class="first">N</span>ews</span><span lang="zh"><span class="first">动</span>态</span></h2>
+    <ul class="news-list">
+      <li>
+        <span class="news-date">2026.10</span>
+        <span>
+          <span lang="en"><strong>COCO Matrix</strong> released <a href="https://www.ccmtrx.com/research/co01/" target="_blank" rel="noopener"><strong>CO01</strong></a>, a robot foundation model that learns from experience in context. I contributed to its learning-from-failure, memory, and in-context learning explorations.</span>
+          <span lang="zh"><strong>COCO Matrix</strong> 发布 <a href="https://www.ccmtrx.com/research/co01/" target="_blank" rel="noopener"><strong>CO01</strong></a>，一个能在上下文中从经验学习的机器人基础模型。我参与了其中从失败中学习、记忆与上下文学习方向的探索。</span>
+        </span>
+      </li>
+      <li>
+        <span class="news-date">2026.11</span>
+        <span>
+          <span lang="en"><strong>LOGIV</strong> was featured by <a href="https://mp.weixin.qq.com/s/QtNtKt_vlgVs9GoNSgU_sQ" target="_blank" rel="noopener"><strong>Synced (机器之心)</strong></a>.</span>
+          <span lang="zh"><strong>LOGIV</strong> 被<a href="https://mp.weixin.qq.com/s/QtNtKt_vlgVs9GoNSgU_sQ" target="_blank" rel="noopener"><strong>机器之心</strong></a>报道。</span>
+        </span>
+      </li>
+      <li>
+        <span class="news-date">2026.10</span>
+        <span>
+          <span lang="en"><a href="https://arxiv.org/abs/2610.40016" target="_blank" rel="noopener"><strong>LOGIV</strong></a> (co-first author) is out on arXiv (submitted to <strong>ICRA 2027</strong>).</span>
+          <span lang="zh"><a href="https://arxiv.org/abs/2610.40016" target="_blank" rel="noopener"><strong>LOGIV</strong></a>（共同一作）已发布在 arXiv（投稿 <strong>ICRA 2027</strong>）。</span>
+        </span>
+      </li>
+      <li>
+        <span class="news-date">2026.09</span>
+        <span>
+          <span lang="en">Started my exchange semester at the <strong>University of Toronto</strong>.</span>
+          <span lang="zh">开始在<strong>多伦多大学</strong>的交换学期。</span>
+        </span>
+      </li>
+      <li>
+        <span class="news-date">2026.06</span>
+        <span>
+          <span lang="en">Joined <strong>COCO Matrix</strong> as a research intern.</span>
+          <span lang="zh">加入 <strong>COCO Matrix</strong> 担任研究实习生。</span>
+        </span>
+      </li>
+      <li>
+        <span class="news-date">2026.06</span>
+        <span>
+          <span lang="en">🏆 Team Prismbot won the <strong>Champion</strong> of the <strong>AgiBot World Challenge 2026</strong> (Reasoning to Action Track) at <strong>ICRA 2026</strong>, among 526 teams from 27 countries (coverage: <a href="https://agibot.com/news/newsroom/agibot-world-challenge-2026-advances-emb-73" target="_blank" rel="noopener">AgiBot</a>, <a href="https://mp.weixin.qq.com/s/pLX3sjCNHWuz0xoUWqjuYw" target="_blank" rel="noopener">vivo News</a>).</span>
+          <span lang="zh">🏆 Prismbot 团队在 <strong>ICRA 2026</strong> 获得 <strong>AgiBot World Challenge 2026</strong>（Reasoning to Action 赛道）<strong>冠军</strong>，参赛队伍 526 支，来自 27 个国家（报道：<a href="https://agibot.com/news/newsroom/agibot-world-challenge-2026-advances-emb-73" target="_blank" rel="noopener">智元</a>、<a href="https://mp.weixin.qq.com/s/pLX3sjCNHWuz0xoUWqjuYw" target="_blank" rel="noopener">vivo News</a>）。</span>
+        </span>
+      </li>
+      <li>
+        <span class="news-date">2025.12</span>
+        <span>
+          <span lang="en">Joined <strong>vivo Robotics Lab</strong> as a research intern.</span>
+          <span lang="zh">加入 <strong>vivo 机器人实验室</strong>担任研究实习生。</span>
+        </span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PUBLICATIONS ============ -->
+<section id="publications" class="section">
+  <div class="container">
+    <h2 class="section-title"><span lang="en"><span class="first">P</span>ublications</span><span lang="zh"><span class="first">论</span>文</span></h2>
+    <p class="pub-note">
+      <span lang="en">* denotes equal contribution, † corresponding author.</span>
+      <span lang="zh">* 表示共同第一作者，† 表示通讯作者。</span>
+    </p>
+
+    <div class="pub-year">2026</div>
+
+    <!-- TODO(Peter): replace the .anon line with the real author list once the paper is public -->
+    <div class="pub-entry">
+      <div class="pub-thumb fit"><img src="assets/img/leaf.jpg" alt="LEAF teaser"></div>
+      <div>
+        <div class="pub-title"><a href="https://peter-cuhk.github.io/LEAF/" target="_blank" rel="noopener">LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?</a></div>
+        <div class="pub-authors"><span class="anon"><span lang="en">Authors anonymized during review</span><span lang="zh">评审期间作者匿名</span></span></div>
+        <div class="pub-venue"><span lang="en">Submitted to CVPR 2027</span><span lang="zh">CVPR 2027 投稿</span></div>
+        <div class="pub-links">
+          <a href="https://peter-cuhk.github.io/LEAF/" target="_blank" rel="noopener">Project</a>
+        </div>
+        <div class="pub-extra">
+          <span lang="en">A benchmark of 40 manipulation tasks built around hidden traps that blind retries cannot get past. It measures whether an agent-as-policy robot detects its failure, diagnoses the cause, and changes what it does.</span>
+          <span lang="zh">包含 40 个围绕隐藏陷阱设计的操作任务，盲目重试无法通过。用于评测 agent-as-policy 机器人能否发现失败、诊断原因并调整策略。</span>
+          <br><span class="highlight">40</span> <span lang="en">tasks</span><span lang="zh">个任务</span> · <span class="highlight">3,303</span> <span lang="en">trajectories</span><span lang="zh">条轨迹</span> · <span class="highlight">6.45M</span> <span lang="en">control steps</span><span lang="zh">控制步</span>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="pub-entry">
+      <div class="pub-thumb"><img class="cover" src="assets/img/logiv.jpg" alt="LOGIV teaser"></div>
+      <div>
+        <div class="pub-title"><a href="https://enqiao-lu.github.io/logiv-project/" target="_blank" rel="noopener">LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks</a></div>
+        <div class="pub-authors">
+          Enqiao Lu*, <u>Yuxiang Xie</u>*, Xingrui Yu†, Yuyang Wang, Yipeng Gu, Zhirui Fang, Xinrun Xu,
+          Zhenglin Wan, Pengfei Zhou, Wangbo Zhao, Yang You, Yuxiang Gao, Ivor Tsang
+        </div>
+        <div class="pub-venue"><span lang="en">Submitted to ICRA 2027</span><span lang="zh">ICRA 2027 投稿</span><span class="pub-badge"><span lang="en">Co-first author</span><span lang="zh">共同一作</span></span></div>
+        <div class="pub-links">
+          <a href="https://enqiao-lu.github.io/logiv-project/" target="_blank" rel="noopener">Project</a>
+          <a href="https://arxiv.org/abs/2610.40016" target="_blank" rel="noopener">Paper</a>
+          <a href="https://github.com/Enqiao-Lu/LOGIV" target="_blank" rel="noopener">Code</a>
+          <a href="https://mp.weixin.qq.com/s/QtNtKt_vlgVs9GoNSgU_sQ" target="_blank" rel="noopener"><span lang="en">机器之心</span><span lang="zh">机器之心报道</span></a>
+        </div>
+        <div class="pub-extra">
+          <span lang="en">A task-graph framework that verifies physical preconditions during execution and repairs only what the remaining plan depends on, on top of existing VLA / WAM policies.</span>
+          <span lang="zh">基于显式任务图的执行框架：执行中持续校验物理前提条件，失败后只修复剩余计划所依赖的部分，可直接叠加在现有 VLA / WAM 策略之上。</span>
+          <br>RoboTwin V2 <span class="highlight">+10.67 pp</span> · BiCoord <span class="highlight">+15.33 pp</span> · <span lang="en">Real robot</span><span lang="zh">真机</span> <span class="highlight">12/30 → 17/30</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section section-alt">
+  <div class="container">
+    <h2 class="section-title"><span lang="en"><span class="first">P</span>rojects</span><span lang="zh"><span class="first">项</span>目</span></h2>
+
+    <div class="pub-entry">
+      <div class="pub-thumb"><img class="cover" src="assets/img/co01.jpg" alt="CO01: Experience is the prompt"></div>
+      <div>
+        <div class="pub-title"><a href="https://www.ccmtrx.com/research/co01/" target="_blank" rel="noopener">CO01: Experience is the Prompt</a><span class="pub-badge"><span lang="en">Tech Report</span><span lang="zh">技术报告</span></span></div>
+        <div class="pub-authors"><span lang="en">CO01 Team, COCO Matrix · Contributor</span><span lang="zh">CO01 团队，COCO Matrix · 参与者</span></div>
+        <div class="pub-venue">Oct 2026</div>
+        <div class="pub-desc">
+          <span lang="en">A robot foundation model that learns from experience in context, with no task-specific retraining. It adapts from demonstrations by people or other robots, its own earlier attempts and how they turned out, and guidance by voice or gesture. My work explored <strong>learning from failure</strong>, <strong>memory</strong>, and <strong>in-context learning</strong> for the model.</span>
+          <span lang="zh">一个在上下文中从经验学习的机器人基础模型，无需针对具体任务重新训练。它能从人或其他机器人的演示、自己此前的尝试及结果、语音或手势指导中即时适应。我参与的工作是为模型探索<strong>从失败中学习</strong>、<strong>记忆</strong>与<strong>上下文学习</strong>。</span>
+        </div>
+        <div class="pub-links">
+          <a href="https://www.ccmtrx.com/research/co01/" target="_blank" rel="noopener"><span lang="en">Report</span><span lang="zh">报告</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-entry">
+      <div class="pub-thumb"><video src="assets/video/sort-packages.mp4" autoplay muted loop playsinline preload="metadata"></video></div>
+      <div>
+        <div class="pub-title">AgiBot World Challenge 2026 — Reasoning to Action Track<span class="pub-badge">🏆 Champion</span></div>
+        <div class="pub-authors"><span lang="en">Team Prismbot · Core member</span><span lang="zh">Prismbot 团队 · 核心成员</span></div>
+        <div class="pub-venue">ICRA 2026 · Mar 2026 – Jun 2026</div>
+        <div class="pub-desc">
+          <ul lang="en">
+            <li>Led the full post-training pipeline for AcotVLA: data, training, and evaluation.</li>
+            <li>Extended the LeRobot-format pipeline with depth input, inspired by Spatial Forcing.</li>
+            <li>Refined the VLA architecture and inference efficiency for long-horizon robustness.</li>
+          </ul>
+          <ul lang="zh">
+            <li>负责 AcotVLA 完整后训练流程：数据、训练与评测。</li>
+            <li>参考 Spatial Forcing，为 LeRobot 格式数据管线加入深度输入。</li>
+            <li>改进 VLA 结构并优化推理效率，提升长程任务鲁棒性。</li>
+          </ul>
+        </div>
+        <div class="pub-links">
+          <a href="assets/img/award.png" target="_blank" rel="noopener"><span lang="en">Certificate</span><span lang="zh">获奖证书</span></a>
+          <a href="https://agibot.com/news/newsroom/agibot-world-challenge-2026-advances-emb-73" target="_blank" rel="noopener"><span lang="en">Media (AgiBot)</span><span lang="zh">智元官方报道</span></a>
+          <a href="https://mp.weixin.qq.com/s/pLX3sjCNHWuz0xoUWqjuYw" target="_blank" rel="noopener"><span lang="en">Media (vivo News)</span><span lang="zh">vivo 官方报道</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-entry">
+      <div class="pub-thumb fit"><img src="assets/img/robot-data-studio.jpg" alt="Robot Data Studio workspace overview"></div>
+      <div>
+        <div class="pub-title"><a href="https://github.com/Peter-cuhk/robot-data-studio" target="_blank" rel="noopener">Robot Data Studio</a><span class="pub-badge muted">50+ ⭐</span></div>
+        <div class="pub-authors"><span lang="en">Independent project</span><span lang="zh">个人项目</span></div>
+        <div class="pub-venue">Jul 2026</div>
+        <div class="pub-desc">
+          <span lang="en"><strong>Motivation:</strong> a robot policy is only as good as its data, and the data pipeline matters as much as the model. Yet there was no good platform for screening and cleaning robot data, and dataset formats were fragmented. Robot Data Studio unifies these steps in one local-first workbench: inspection, cleaning, Rerun replay, and conversion between formats such as LeRobot and ACT HDF5, plus a quality report on visual quality, time sync, state/action alignment, and kinematic consistency.</span>
+          <span lang="zh"><strong>动机：</strong>机器人策略表现好不好，很大程度上取决于数据，数据管线和模型同样重要。但市面上一直缺少好用的数据筛选与清洗平台，数据格式也各不统一。Robot Data Studio 把这些环节统一到一个本地优先的工作台里：数据检查、清洗、Rerun 回放，以及 LeRobot、ACT HDF5 等格式之间的转换，并生成覆盖视觉质量、时间同步、状态/动作对齐与运动学一致性的质量报告。</span>
+        </div>
+        <div class="pub-links">
+          <a href="https://github.com/Peter-cuhk/robot-data-studio" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="section">
+  <div class="container">
+    <h2 class="section-title"><span lang="en"><span class="first">E</span>xperience</span><span lang="zh"><span class="first">经</span>历</span></h2>
+    <div class="exp-list">
+      <div class="exp-entry">
+        <div class="exp-date">Sep 2026 – Jan 2027</div>
+        <div class="exp-info">
+          <div class="exp-org"><span lang="en">University of Toronto</span><span lang="zh">多伦多大学</span></div>
+          <div class="exp-role"><span lang="en">Exchange Student, ECE · Toronto, Canada</span><span lang="zh">电子与计算机工程交换生 · 加拿大多伦多</span></div>
+        </div>
+      </div>
+      <div class="exp-entry">
+        <div class="exp-date">Jun 2026 – Present</div>
+        <div class="exp-info">
+          <div class="exp-org">COCO Matrix</div>
+          <div class="exp-role"><span lang="en">Research Intern</span><span lang="zh">研究实习生</span></div>
+          <div class="exp-desc">
+            <span lang="en">Mentored by <a href="https://wkwan7.github.io/" target="_blank" rel="noopener">Weikang Wan</a>, <a href="https://www.mengdixu.me/" target="_blank" rel="noopener">Mengdi Xu</a>, and <a href="https://yuxianggao.com/" target="_blank" rel="noopener">Yuxiang Gao</a>.</span>
+            <span lang="zh">导师：<a href="https://wkwan7.github.io/" target="_blank" rel="noopener">Weikang Wan</a>、<a href="https://www.mengdixu.me/" target="_blank" rel="noopener">Mengdi Xu</a>、<a href="https://yuxianggao.com/" target="_blank" rel="noopener">Yuxiang Gao</a>。</span>
+          </div>
+        </div>
+      </div>
+      <div class="exp-entry">
+        <div class="exp-date">Dec 2025 – Jun 2026</div>
+        <div class="exp-info">
+          <div class="exp-org"><span lang="en">vivo Robotics Lab</span><span lang="zh">vivo 机器人实验室</span></div>
+          <div class="exp-role"><span lang="en">Research Intern</span><span lang="zh">研究实习生</span></div>
+          <div class="exp-desc">
+            <span lang="en">Studied and applied state-of-the-art VLA models (ACT, π0.5, DreamVLA, MemoryVLA, AcotVLA) to high-precision assembly. Deployed and calibrated the ALOHA teleoperation system for demonstration collection. Led our entry to the AgiBot World Challenge 2026, which won first place.</span>
+            <span lang="zh">调研并应用前沿 VLA 模型（ACT、π0.5、DreamVLA、MemoryVLA、AcotVLA）完成高精度装配任务；部署并标定 ALOHA 遥操作系统采集高质量演示数据；负责 AgiBot World Challenge 2026 参赛并获得冠军。</span>
+          </div>
+        </div>
+      </div>
+      <div class="exp-entry">
+        <div class="exp-date">Sep 2025 – Dec 2025</div>
+        <div class="exp-info">
+          <div class="exp-org"><span lang="en">Intelligent Healthcare &amp; Autonomous Robotics Lab</span><span lang="zh">智能医疗与自主机器人实验室</span></div>
+          <div class="exp-role"><span lang="en">Research Student</span><span lang="zh">研究学生</span></div>
+          <div class="exp-desc">
+            <span lang="en">Built autonomous surgical control by combining motion planning with learned vision: collision-free trajectory planning in dynamic scenes and monocular depth estimation for obstacle avoidance.</span>
+            <span lang="zh">结合运动规划与学习型视觉开发手术机器人自主控制：动态环境下的无碰撞轨迹规划，以及用于避障的单目深度估计。</span>
+          </div>
+        </div>
+      </div>
+      <div class="exp-entry">
+        <div class="exp-date">Sep 2024 – Jun 2028</div>
+        <div class="exp-info">
+          <div class="exp-org"><span lang="en">The Chinese University of Hong Kong, Shenzhen</span><span lang="zh">香港中文大学（深圳）</span></div>
+          <div class="exp-role"><span lang="en">B.Eng. in Electrical and Computer Engineering</span><span lang="zh">电子与计算机工程 本科</span></div>
+          <div class="exp-desc">
+            <span lang="en">GPA 3.84/4.00 (top 3%).</span>
+            <span lang="zh">GPA 3.84/4.00（前 3%）。</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HONORS & SKILLS ============ -->
+<section id="honors" class="section section-alt">
+  <div class="container two-col">
+    <div>
+      <h2 class="col-title"><span lang="en"><span class="first">H</span>onors &amp; Awards</span><span lang="zh"><span class="first">荣</span>誉奖项</span></h2>
+      <ul class="honor-list">
+        <li>
+          <span><span lang="en"><strong>Champion</strong>, AgiBot World Challenge 2026 (Reasoning to Action), ICRA 2026</span><span lang="zh"><strong>冠军</strong>，AgiBot World Challenge 2026（Reasoning to Action），ICRA 2026</span></span>
+          <span class="yr">2026</span>
+        </li>
+        <li>
+          <span><span lang="en">Dean's List, CUHK-Shenzhen</span><span lang="zh">院长嘉许名单，港中大（深圳）</span></span>
+          <span class="yr">2024–25</span>
+        </li>
+        <li>
+          <span><span lang="en">Undergraduate Research Award</span><span lang="zh">本科生研究奖</span></span>
+          <span class="yr">CUHK-SZ</span>
+        </li>
+        <li>
+          <span><span lang="en">Academic Performance Scholarship</span><span lang="zh">学业优秀奖学金</span></span>
+          <span class="yr">CUHK-SZ</span>
+        </li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="col-title"><span lang="en"><span class="first">S</span>kills</span><span lang="zh"><span class="first">技</span>能</span></h2>
+      <div class="skill-group">
+        <div class="skill-label"><span lang="en">Languages &amp; Frameworks</span><span lang="zh">语言与框架</span></div>
+        <div class="chips"><span>Python</span><span>PyTorch</span><span>MATLAB</span><span>OpenCV</span><span>LeRobot</span></div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-label"><span lang="en">Robotics</span><span lang="zh">机器人算法</span></div>
+        <div class="chips"><span>VLA post-training</span><span>Motion Planning (RRT*)</span><span>Trajectory Optimization</span><span>PID / MPC</span><span>Teleoperation (ALOHA, WidowX)</span></div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-label"><span lang="en">Simulation &amp; Tools</span><span lang="zh">仿真与工具</span></div>
+        <div class="chips"><span>Isaac Sim</span><span>CoppeliaSim</span><span>RoboTwin 2.0</span><span>LIBERO</span><span>Genie Sim 3.0</span><span>Docker</span><span>Git</span><span>Linux</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRAVEL ============ -->
+<!-- Places are listed in travel-data.js -->
+<section id="travel" class="section">
+  <div class="container">
+    <h2 class="section-title"><span lang="en"><span class="first">B</span>eyond the Lab</span><span lang="zh"><span class="first">实</span>验室之外</span></h2>
+    <p class="travel-intro">
+      <span lang="en">When I'm not training robots, I love to travel. Here are the places I've been.</span>
+      <span lang="zh">不训练机器人的时候，我喜欢旅行。这里记录了我去过的地方。</span>
+    </p>
+
+    <div class="travel-card">
+      <div class="travel-head">
+        <div class="travel-stats">
+          <div><span class="num" id="stat-countries">0</span><span class="lbl"><span lang="en">countries</span><span lang="zh">个国家</span></span></div>
+          <div><span class="num" id="stat-cities">0</span><span class="lbl"><span lang="en">places</span><span lang="zh">个地点</span></span></div>
+          <div><span class="num" id="stat-since">—</span><span class="lbl"><span lang="en">since</span><span lang="zh">起始年份</span></span></div>
+        </div>
+        <div class="year-chips" id="travel-years"></div>
+      </div>
+
+      <div class="travel-map" id="travel-map">
+        <div class="map-controls">
+          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+          <button type="button" id="zoom-reset" aria-label="Reset view">⟲</button>
+        </div>
+        <div class="map-loading"><span lang="en">Loading map…</span><span lang="zh">地图加载中…</span></div>
+        <div class="travel-tip" id="travel-tip"></div>
+      </div>
+      <div class="map-hint">
+        <span class="map-legend">
+          <span><i class="lg-visited"></i><span lang="en">Visited</span><span lang="zh">去过</span></span>
+          <span><i class="lg-wish"></i><span lang="en">Want to go</span><span lang="zh">想去</span></span>
+        </span>
+        <span><span lang="en">Drag to pan · ⌘/Ctrl + scroll to zoom · click a place to fly there</span><span lang="zh">拖动平移 · ⌘/Ctrl + 滚轮缩放 · 点击地点可定位</span></span>
+      </div>
+
+      <div class="travel-list" id="travel-list"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    © 2026 Yuxiang Xie ·
+    <span lang="en">Design inspired by <a href="https://wkwan7.github.io/" target="_blank" rel="noopener">Weikang Wan's homepage</a></span>
+    <span lang="zh">设计参考 <a href="https://wkwan7.github.io/" target="_blank" rel="noopener">Weikang Wan 的主页</a></span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<script src="travel-data.js"></script>
+<script src="travel.js"></script>
+</body>
+</html>
