@@ -369,3 +369,16 @@ img, video { max-width: 100%; }
   .two-col { grid-template-columns: 1fr; gap: 40px; }
   .news-list li { grid-template-columns: 1fr; gap: 2px; }
 }
+
+/* ---------- video modal ---------- */
+.video-modal {
+  margin: auto; padding: 0; border: none; background: #000; border-radius: 10px; overflow: visible;
+  width: min(92vw, 1100px); max-width: none;
+}
+.video-modal::backdrop { background: rgba(20, 20, 19, 0.82); }
+.video-modal video { display: block; width: 100%; height: auto; max-height: 86vh; border-radius: 10px; background: #000; }
+.video-close {
+  position: absolute; top: -40px; right: -4px; width: 34px; height: 34px;
+  border: none; background: none; color: #fff; font-size: 30px; line-height: 1; cursor: pointer; opacity: .85;
+}
+.video-close:hover { opacity: 1; }

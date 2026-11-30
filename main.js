@@ -42,3 +42,20 @@
   }, { threshold: 0.25 });
   videos.forEach(function (v) { io.observe(v); });
 })();
+
+// Video popups: links with data-video-open="<dialog id>" open a <dialog> player
+(function () {
+  document.querySelectorAll('[data-video-open]').forEach(function (link) {
+    var dlg = document.getElementById(link.getAttribute('data-video-open'));
+    if (!dlg || typeof dlg.showModal !== 'function') return; // fall back to opening the file
+    var video = dlg.querySelector('video');
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      dlg.showModal();
+      video.play().catch(function () {});
+    });
+    dlg.querySelector('.video-close').addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('close', function () { video.pause(); });
+  });
+})();
