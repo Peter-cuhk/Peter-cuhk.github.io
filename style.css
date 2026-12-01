@@ -216,6 +216,9 @@ img, video { max-width: 100%; }
 .pub-links a:hover { background: var(--primary); color: var(--bg); border-color: var(--primary); }
 .pub-extra { font-family: var(--font-sans); font-size: .84rem; color: var(--text-light); margin-top: 6px; }
 .pub-extra .highlight { color: var(--primary); font-weight: 600; }
+.pub-mm { font-family: var(--font-sans); font-size: .84rem; color: var(--text-secondary); line-height: 1.6; margin-top: 8px; }
+.pub-mm p { margin: 0 0 4px; }
+.pub-mm .mm-label { font-weight: 600; color: var(--text); margin-right: 6px; }
 
 /* ---------- experience ---------- */
 .exp-list { position: relative; }

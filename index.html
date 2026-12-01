@@ -8,7 +8,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261201">
   <script>
     // apply saved language before first paint
     (function () {
@@ -194,10 +194,9 @@
         <div class="pub-title">Drifting Policies for Vision-Language-Action Models: One-Step Policies that Learn from Rewards</div>
         <div class="pub-authors"><u>Yuxiang Xie</u>*, et al.</div>
         <div class="pub-venue">AAAI 2027<span class="pub-badge"><span lang="en">Co-first author</span><span lang="zh">共同一作</span></span></div>
-        <div class="pub-extra">
-          <span lang="en">Replaces the flow-matching head of a VLA with a drifting action expert that emits an action chunk in one forward pass, and introduces VSDI, a likelihood-free, critic-free RL procedure in which verifier-checked subtask successes attract and failures repel.</span>
-          <span lang="zh">用 drifting 动作专家替换 VLA 的 flow matching 动作头，单次前向即可生成动作块；并提出 VSDI：一种无需似然、无需 critic 的强化学习方法，由验证器判定的子任务成功样本作为吸引目标、失败样本作为排斥目标。</span>
-          <br>LIBERO-Plus <span class="highlight">90.8</span> <span lang="en">(+4.1 over π<sub>0.5</sub>)</span><span lang="zh">（比 π<sub>0.5</sub> 高 4.1）</span> · RoboCasa365 <span class="highlight">16.7% vs 7.1%</span> · <span lang="en">1-step inference</span><span lang="zh">单步推理</span>
+        <div class="pub-mm">
+          <p><span class="mm-label"><span lang="en">Motivation</span><span lang="zh">动机</span></span><span lang="en">VLAs generate actions with flow-matching or diffusion heads that integrate over ten or more steps. This slows control and exposes no tractable likelihood, so reinforcement learning cannot improve the deployed model directly.</span><span lang="zh">VLA 通常用 flow matching 或扩散动作头生成动作，推理要积分十步以上，控制延迟高；而且这类动作头没有可计算的似然，强化学习无法直接改进部署的模型。</span></p>
+          <p><span class="mm-label"><span lang="en">Method</span><span lang="zh">方法</span></span><span lang="en">Replaces the flow-matching head with a drifting action expert that emits an action chunk in one forward pass, trained by a field in which positive samples attract candidates and candidates repel each other. VSDI scores rollouts subtask by subtask with a rule-based verifier, and verified successes re-enter the field as advantage-weighted attraction targets, with no likelihood, ratio, or critic.</span><span lang="zh">用 drifting 动作专家替换 flow matching 动作头，单次前向即可生成动作块；训练时正样本吸引候选，候选之间互相排斥。VSDI 用基于规则的验证器逐个子任务给 rollout 打分，验证成功的样本按优势加权，作为吸引目标重新进入训练，全程不需要似然、概率比或 critic。</span></p>
         </div>
       </div>
     </div>
@@ -214,10 +213,9 @@
           <a href="https://peter-cuhk.github.io/LEAF/" target="_blank" rel="noopener">Project</a>
           <a href="assets/video/leaf-overview.mp4" data-video-open="leaf-video"><span lang="en">▶ Video</span><span lang="zh">▶ 视频</span></a>
         </div>
-        <div class="pub-extra">
-          <span lang="en">A benchmark of 40 manipulation tasks built around hidden traps that blind retries cannot get past. It measures whether an agent-as-policy robot detects its failure, diagnoses the cause, and changes what it does.</span>
-          <span lang="zh">包含 40 个围绕隐藏陷阱设计的操作任务，盲目重试无法通过。用于评测 agent-as-policy 机器人能否发现失败、诊断原因并调整策略。</span>
-          <br><span class="highlight">40</span> <span lang="en">tasks</span><span lang="zh">个任务</span> · <span class="highlight">3,303</span> <span lang="en">trajectories</span><span lang="zh">条轨迹</span> · <span class="highlight">6.45M</span> <span lang="en">control steps</span><span lang="zh">控制步</span>
+        <div class="pub-mm">
+          <p><span class="mm-label"><span lang="en">Motivation</span><span lang="zh">动机</span></span><span lang="en">Robot foundation models must act zero-shot, notice and diagnose their own failures, and revise their strategy. Standard benchmarks score task success, which can rise through retries or resampling alone.</span><span lang="zh">机器人基础模型需要零样本执行任务，在执行中发现并诊断失败，再调整策略。现有基准只看任务成功率，而成功率单靠重试或重采样也能涨上去。</span></p>
+          <p><span class="mm-label"><span lang="en">Method</span><span lang="zh">方法</span></span><span lang="en">40 manipulation tasks built around hidden traps that require a change of strategy, with interchangeable agent and robot harnesses linked through MCP. The evaluator separates clean success, within-attempt repair, and cross-attempt recovery against memory-free retries. Revealing the hidden cause removes most frontier-agent errors, pointing to causal diagnosis as the main bottleneck.</span><span lang="zh">构建 40 个带隐藏陷阱、必须换策略才能通过的操作任务，通过 MCP 让 agent 与机器人 harness 可以互换。评测器把一次成功、尝试内修复和跨尝试恢复分开计分，并用无记忆重试作对照。告知隐藏原因后，前沿 agent 的大部分错误随之消失，说明因果诊断是主要瓶颈。</span></p>
         </div>
       </div>
     </div>
@@ -238,10 +236,9 @@
           <a href="https://github.com/Enqiao-Lu/LOGIV" target="_blank" rel="noopener">Code</a>
           <a href="https://mp.weixin.qq.com/s/QtNtKt_vlgVs9GoNSgU_sQ" target="_blank" rel="noopener"><span lang="en">机器之心</span><span lang="zh">机器之心报道</span></a>
         </div>
-        <div class="pub-extra">
-          <span lang="en">A task-graph framework that verifies physical preconditions during execution and repairs only what the remaining plan depends on, on top of existing VLA / WAM policies.</span>
-          <span lang="zh">基于显式任务图的执行框架：执行中持续校验物理前提条件，失败后只修复剩余计划所依赖的部分，可直接叠加在现有 VLA / WAM 策略之上。</span>
-          <br>RoboTwin V2 <span class="highlight">+10.67 pp</span> · BiCoord <span class="highlight">+15.33 pp</span> · <span lang="en">Real robot</span><span lang="zh">真机</span> <span class="highlight">12/30 → 17/30</span>
+        <div class="pub-mm">
+          <p><span class="mm-label"><span lang="en">Motivation</span><span lang="zh">动机</span></span><span lang="en">Later actions can undo physical conditions established earlier, while the remaining plan still depends on them. Recovery has to find what failed and restore what the unfinished steps need.</span><span lang="zh">后续动作可能破坏前面已建立的物理条件，而剩余计划仍依赖这些条件。恢复时必须找出哪里出错，并补回未完成步骤所需的条件。</span></p>
+          <p><span class="mm-label"><span lang="en">Method</span><span lang="zh">方法</span></span><span lang="en">Compiles validated plans into task graphs that encode physical dependencies and resource ordering. On top of existing VLA and WAM policies, LOGIV checks conditions from observations, traces failures to plan local repairs, and validates the revised plan before resuming.</span><span lang="zh">把验证过的计划编译成任务图，显式编码物理依赖和资源顺序。在现有 VLA / WAM 策略之上，LOGIV 从观测中校验条件，把失败追溯到局部并规划修复，修订后的计划通过验证后再继续执行。</span></p>
         </div>
       </div>
     </div>
@@ -470,7 +467,7 @@
   </video>
 </dialog>
 
-<script src="main.js"></script>
+<script src="main.js?v=20261201"></script>
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
 <script src="travel-data.js"></script>
