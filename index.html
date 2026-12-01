@@ -118,6 +118,13 @@
     <h2 class="section-title"><span lang="en"><span class="first">N</span>ews</span><span lang="zh"><span class="first">动</span>态</span></h2>
     <ul class="news-list">
       <li>
+        <span class="news-date">2026.12</span>
+        <span>
+          <span lang="en">🎉 <strong>Drifting Policies for VLA Models</strong> (co-first author) was accepted to <strong>AAAI 2027</strong>.</span>
+          <span lang="zh">🎉 <strong>Drifting Policies for VLA Models</strong>（共同一作）被 <strong>AAAI 2027</strong> 接收。</span>
+        </span>
+      </li>
+      <li>
         <span class="news-date">2026.10</span>
         <span>
           <span lang="en"><strong>COCO Matrix</strong> released <a href="https://www.ccmtrx.com/research/co01/" target="_blank" rel="noopener"><strong>CO01</strong></a>, a robot foundation model that learns from experience in context. I contributed to its learning-from-failure, memory, and in-context learning explorations. Coverage: <a href="https://mp.weixin.qq.com/s/w8eA5hM4E0Afynba_aO52g" target="_blank" rel="noopener"><strong>Synced (机器之心)</strong></a>.</span>
@@ -180,6 +187,20 @@
     </p>
 
     <div class="pub-year">2026</div>
+
+    <div class="pub-entry">
+      <div class="pub-thumb fit"><a href="assets/img/drifting.jpg" target="_blank" rel="noopener"><img src="assets/img/drifting.jpg" alt="Drifting Policies method overview"></a></div>
+      <div>
+        <div class="pub-title">Drifting Policies for Vision-Language-Action Models: One-Step Policies that Learn from Rewards</div>
+        <div class="pub-authors"><u>Yuxiang Xie</u>*, et al.</div>
+        <div class="pub-venue">AAAI 2027<span class="pub-badge"><span lang="en">Co-first author</span><span lang="zh">共同一作</span></span></div>
+        <div class="pub-extra">
+          <span lang="en">Replaces the flow-matching head of a VLA with a drifting action expert that emits an action chunk in one forward pass, and introduces VSDI, a likelihood-free, critic-free RL procedure in which verifier-checked subtask successes attract and failures repel.</span>
+          <span lang="zh">用 drifting 动作专家替换 VLA 的 flow matching 动作头，单次前向即可生成动作块；并提出 VSDI：一种无需似然、无需 critic 的强化学习方法，由验证器判定的子任务成功样本作为吸引目标、失败样本作为排斥目标。</span>
+          <br>LIBERO-Plus <span class="highlight">90.8</span> <span lang="en">(+4.1 over π<sub>0.5</sub>)</span><span lang="zh">（比 π<sub>0.5</sub> 高 4.1）</span> · RoboCasa365 <span class="highlight">16.7% vs 7.1%</span> · <span lang="en">1-step inference</span><span lang="zh">单步推理</span>
+        </div>
+      </div>
+    </div>
 
     <!-- TODO(Peter): replace the .anon line with the real author list once the paper is public -->
     <div class="pub-entry">

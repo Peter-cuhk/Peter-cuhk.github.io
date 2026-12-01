@@ -177,6 +177,7 @@ img, video { max-width: 100%; }
 /* thumbnails that follow the image's own aspect ratio (no letterbox padding) */
 .pub-thumb.fit { aspect-ratio: auto; background: transparent; display: block; }
 .pub-thumb.fit img { height: auto; display: block; object-fit: fill; }
+.pub-thumb > a { display: block; width: 100%; cursor: zoom-in; }
 .pub-entry:hover .pub-thumb.fit img { transform: none; }
 .pub-entry:hover .pub-thumb img, .pub-entry:hover .pub-thumb video { transform: scale(1.03); }
 .pub-thumb.typo {
