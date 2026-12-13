@@ -32,8 +32,17 @@
 
 // Only play thumbnail videos while they are on screen
 (function () {
-  var videos = document.querySelectorAll('.pub-thumb video');
-  if (!('IntersectionObserver' in window)) return;
+  var videos = document.querySelectorAll('.pub-thumb video, .demo-media video');
+  // Demo clips play a little faster than real time
+  document.querySelectorAll('.demo-media video').forEach(function (v) {
+    var setRate = function () { v.defaultPlaybackRate = 1.5; v.playbackRate = 1.5; };
+    setRate();
+    v.addEventListener('loadedmetadata', setRate);
+  });
+  if (!('IntersectionObserver' in window)) {
+    videos.forEach(function (v) { v.play().catch(function () {}); });
+    return;
+  }
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (en) {
       if (en.isIntersecting) en.target.play().catch(function () {});

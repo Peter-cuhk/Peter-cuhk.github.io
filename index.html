@@ -8,7 +8,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="style.css?v=20261201">
+  <link rel="stylesheet" href="style.css?v=20261213">
   <script>
     // apply saved language before first paint
     (function () {
@@ -28,6 +28,7 @@
         <a href="#about"><span lang="en">About</span><span lang="zh">关于</span></a>
         <a href="#publications"><span lang="en">Publications</span><span lang="zh">论文</span></a>
         <a href="#projects"><span lang="en">Projects</span><span lang="zh">项目</span></a>
+        <a href="#demos"><span lang="en">Demos</span><span lang="zh">演示</span></a>
         <a href="#experience"><span lang="en">Experience</span><span lang="zh">经历</span></a>
         <a href="#honors"><span lang="en">Honors</span><span lang="zh">荣誉</span></a>
         <a href="#travel"><span lang="en">Travel</span><span lang="zh">旅行</span></a>
@@ -312,8 +313,83 @@
   </div>
 </section>
 
+<!-- ============ DEMOS ============ -->
+<section id="demos" class="section">
+  <div class="container">
+    <h2 class="section-title"><span lang="en"><span class="first">D</span>emos</span><span lang="zh"><span class="first">演</span>示</span></h2>
+    <p class="demo-intro"><span lang="en">Short clips of things I have built and found fun. Played at 1.5× speed.</span><span lang="zh">一些我做过、觉得有意思的小演示，视频以 1.5 倍速播放。</span></p>
+
+    <div class="demo-grid">
+      <figure class="demo-card">
+        <div class="demo-media"><video src="assets/video/dagger-teleop.mp4" poster="assets/img/dagger-teleop-poster.jpg" muted loop playsinline controls preload="metadata"></video></div>
+        <figcaption>
+          <div class="demo-title"><span lang="en">Seamless Takeover for DAgger VLA</span><span lang="zh">DAgger VLA 无缝接管</span></div>
+          <div class="demo-desc"><span lang="en">While a VLA policy runs on an Astribot S1, a teleoperator can take over at any moment and hand control back without stopping the episode. The corrections become data for DAgger-style training.</span><span lang="zh">VLA 策略在星尘智能 S1 上运行时，遥操作员可以随时接管、再交还控制权，整个过程不用中断。接管时的纠正动作会作为 DAgger 式训练的数据。</span></div>
+          <div class="demo-tags"><span>Astribot S1</span><span>DAgger</span><span>VLA</span></div>
+        </figcaption>
+      </figure>
+      <figure class="demo-card">
+        <div class="demo-media"><video src="assets/video/market.mp4" poster="assets/img/market-poster.jpg" muted loop playsinline controls preload="metadata"></video></div>
+        <figcaption>
+          <div class="demo-title"><span lang="en">Grocery Picking</span><span lang="zh">超市取货</span></div>
+          <div class="demo-desc"><span lang="en">An AgiBot G1 picks drinks off a shelf and puts them into a shopping cart. Live at ICRA 2026 in Vienna.</span><span lang="zh">智元 G1 从货架上取饮料放进购物车。拍摄于维也纳 ICRA 2026 现场。</span></div>
+          <div class="demo-tags"><span>AgiBot G1</span><span>ICRA 2026</span></div>
+        </figcaption>
+      </figure>
+      <figure class="demo-card">
+        <div class="demo-media"><video src="assets/video/clean-desktop.mp4" poster="assets/img/clean-desktop-poster.jpg" muted loop playsinline controls preload="metadata"></video></div>
+        <figcaption>
+          <div class="demo-title"><span lang="en">Tidying a Desk</span><span lang="zh">整理桌面</span></div>
+          <div class="demo-desc"><span lang="en">An AgiBot G1 tidies up a cluttered desk, putting the pens back into the holder.</span><span lang="zh">智元 G1 收拾杂乱的桌面，把笔放回笔筒。</span></div>
+          <div class="demo-tags"><span>AgiBot G1</span><span>Long-horizon</span></div>
+        </figcaption>
+      </figure>
+      <figure class="demo-card">
+        <div class="demo-media"><video src="assets/video/sort-packages.mp4" poster="assets/img/sort-packages-poster.jpg" muted loop playsinline controls preload="metadata"></video></div>
+        <figcaption>
+          <div class="demo-title"><span lang="en">Sorting Packages</span><span lang="zh">分拣包裹</span></div>
+          <div class="demo-desc"><span lang="en">An AgiBot G1 sorts packages by colour. From the AgiBot World Challenge 2026 at ICRA in Vienna, where our team won the Reasoning to Action track.</span><span lang="zh">智元 G1 按颜色分拣包裹。来自维也纳 ICRA 2026 的 AgiBot World Challenge，我们团队拿下了 Reasoning to Action 赛道冠军。</span></div>
+          <div class="demo-tags"><span>AgiBot G1</span><span>AgiBot World Challenge</span></div>
+        </figcaption>
+      </figure>
+      <figure class="demo-card wide">
+        <div class="demo-media"><video src="assets/video/scoop-popcorn.mp4" poster="assets/img/scoop-popcorn-poster.jpg" muted loop playsinline controls preload="metadata"></video></div>
+        <figcaption>
+          <div class="demo-title"><span lang="en">Scooping Popcorn</span><span lang="zh">舀爆米花</span></div>
+          <div class="demo-desc"><span lang="en">An AgiBot G1 scoops popcorn into a cup. Live at ICRA 2026 in Vienna.</span><span lang="zh">智元 G1 用勺子把爆米花舀进杯子。拍摄于维也纳 ICRA 2026 现场。</span></div>
+          <div class="demo-tags"><span>AgiBot G1</span><span>ICRA 2026</span></div>
+        </figcaption>
+      </figure>
+      <figure class="demo-card wide">
+        <div class="demo-media"><video src="assets/video/aloha-teleop.mp4" poster="assets/img/aloha-teleop-poster.jpg" muted loop playsinline controls preload="metadata"></video></div>
+        <figcaption>
+          <div class="demo-title"><span lang="en">Bimanual Teleoperation with WidowX</span><span lang="zh">WidowX 双臂遥操作</span></div>
+          <div class="demo-desc"><span lang="en">Teleoperating a pair of WidowX arms to move objects around the table.</span><span lang="zh">用两台 WidowX 机械臂遥操作，在桌面上移动物体。</span></div>
+          <div class="demo-tags"><span>WidowX</span><span>Teleoperation</span></div>
+        </figcaption>
+      </figure>
+      <figure class="demo-card wide">
+        <div class="demo-media fit"><video src="assets/video/pi05-sim.mp4" poster="assets/img/pi05-sim-poster.jpg" muted loop playsinline controls preload="metadata"></video></div>
+        <figcaption>
+          <div class="demo-title"><span lang="en">π0.5 in Simulation</span><span lang="zh">π0.5 仿真</span></div>
+          <div class="demo-desc"><span lang="en">A π0.5 policy picking up gears in simulation, shown from three camera views.</span><span lang="zh">π0.5 策略在仿真中抓取齿轮，画面是三个相机视角。</span></div>
+          <div class="demo-tags"><span>π0.5</span><span>Simulation</span></div>
+        </figcaption>
+      </figure>
+      <figure class="demo-card wide">
+        <div class="demo-media fit"><video src="assets/video/wiggle-sim.webm" muted loop playsinline controls preload="metadata"></video></div>
+        <figcaption>
+          <div class="demo-title"><span lang="en">Wiggle Insertion in Simulation</span><span lang="zh">仿真中的摆动插入</span></div>
+          <div class="demo-desc"><span lang="en">A part is wiggled into place to finish an insertion, in simulation.</span><span lang="zh">在仿真中通过小幅摆动把零件插装到位。</span></div>
+          <div class="demo-tags"><span>Simulation</span><span>Insertion</span></div>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- ============ EXPERIENCE ============ -->
-<section id="experience" class="section">
+<section id="experience" class="section section-alt">
   <div class="container">
     <h2 class="section-title"><span lang="en"><span class="first">E</span>xperience</span><span lang="zh"><span class="first">经</span>历</span></h2>
     <div class="exp-list">
@@ -373,7 +449,7 @@
 </section>
 
 <!-- ============ HONORS & SKILLS ============ -->
-<section id="honors" class="section section-alt">
+<section id="honors" class="section">
   <div class="container two-col">
     <div>
       <h2 class="col-title"><span lang="en"><span class="first">H</span>onors &amp; Awards</span><span lang="zh"><span class="first">荣</span>誉奖项</span></h2>
@@ -416,7 +492,7 @@
 
 <!-- ============ TRAVEL ============ -->
 <!-- Places are listed in travel-data.js -->
-<section id="travel" class="section">
+<section id="travel" class="section section-alt">
   <div class="container">
     <h2 class="section-title"><span lang="en"><span class="first">B</span>eyond the Lab</span><span lang="zh"><span class="first">实</span>验室之外</span></h2>
     <p class="travel-intro">
@@ -467,7 +543,7 @@
   </video>
 </dialog>
 
-<script src="main.js?v=20261201"></script>
+<script src="main.js?v=20261213"></script>
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
 <script src="travel-data.js"></script>
